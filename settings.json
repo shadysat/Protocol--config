@@ -16,7 +16,7 @@
     }
   },
   "xtream": {
-    "primary_url": "http://xtream.in:9000",
+    "primary_url": "http://xtreamutv.org:9000",
     "backup_urls": [],
     "allow_http": true,
     "allow_https": true
