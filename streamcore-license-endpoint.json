@@ -1,10 +1,11 @@
 
 {
-  "schema_version": 1,
-  "service": "streamcore-license-control",
-  "primary_url": "https://streamkeys.click",
-  "backup_urls": [],
-  "allow_http": false,
-  "allow_https": true,
-  "config_version": 1
+    "schema_version": 1,
+    "service": "streamcore-license-control",
+    "primary_url": "https://streamkeys.click",
+    "backup_urls": [],
+    "allow_http": false,
+    "allow_https": true,
+    "config_version": 2,
+    "signature": "Xa2PPPcbWOt2bj4cRhnQHbx/JPZs178G8yrYFridN+qOmC64K7r33XomNW57HDg2kYwWtvMcNd+wBYoseBtpCQ=="
 }
